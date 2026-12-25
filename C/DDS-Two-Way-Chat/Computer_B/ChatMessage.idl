@@ -1,0 +1,4 @@
+struct ChatMessage {
+    unsigned long sender_id;
+    string<256> message;
+};

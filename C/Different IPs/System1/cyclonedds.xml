@@ -1,0 +1,12 @@
+<CycloneDDS>
+  <Domain>
+    <General>
+      <AllowMulticast>false</AllowMulticast>
+    </General>
+    <Discovery>
+      <Peers>
+        <Peer Address="RECEIVER_IP"/>
+      </Peers>
+    </Discovery>
+  </Domain>
+</CycloneDDS>

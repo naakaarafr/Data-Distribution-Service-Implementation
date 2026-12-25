@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CycloneDDS>
+  <Domain>
+    <General>
+      <AllowMulticast>false</AllowMulticast>
+    </General>
+    <Discovery>
+      <Peers>
+        <!-- Computer B's reachable IP address -->
+        <Peer Address="GATEWAY_IP"/>
+      </Peers>
+    </Discovery>
+  </Domain>
+</CycloneDDS>

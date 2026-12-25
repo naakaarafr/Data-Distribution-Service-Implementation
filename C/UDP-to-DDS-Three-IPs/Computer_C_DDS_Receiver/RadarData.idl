@@ -1,0 +1,7 @@
+struct RadarData {
+    unsigned long radar_id;
+    float latitude;
+    float longitude;
+    float altitude;
+    unsigned long speed;
+};

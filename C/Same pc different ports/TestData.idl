@@ -1,0 +1,8 @@
+module Radar {
+    struct Target {
+        long radar_id;
+        long target_id;
+        float distance;
+        float velocity;
+    };
+};
